@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fischob — you are the fish</title>
+  <meta name="description" content="Fischob is a free, open source 2D ocean survival game with a terminal-inspired look. You are the fish: eat, grow, explore, and escape the sharks.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="page header-inner">
+      <a class="brand" href="#top">
+        <img src="logo.png" alt="Fischob logo" width="24" height="24">
+        <span class="brand-name">fischob</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#gameplay">Gameplay</a>
+        <a href="#features">Features</a>
+        <a href="#controls">Controls</a>
+        <a href="#compare">Compare</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary" href="#download">Download</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="page hero-inner">
+        <img class="hero-logo" src="logo.png" alt="" width="96" height="96">
+        <h1>Fischob</h1>
+        <p class="lede">You are the fish. Eat, grow, explore the ocean — and stay off the menu.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-lg" href="#download">Download</a>
+          <a class="btn btn-secondary btn-lg" href="https://github.com/ishowdih/fischob" target="_blank" rel="noopener">Source</a>
+        </div>
+        <p class="hero-meta mono">in development &middot; by ishowdih &middot; free and open source &middot; MIT</p>
+      </div>
+    </section>
+
+    <section class="section" id="download">
+      <div class="page">
+        <div class="section-head center">
+          <p class="eyebrow mono">// status</p>
+          <h2>Fischob isn't out yet.</h2>
+          <p class="section-sub">The ocean is still being built. Fischob is in active development — no public builds exist today. Watch the repository to get notified the moment the first release surfaces, or check back later; the water will be waiting.</p>
+        </div>
+        <div class="download-card">
+          <img class="download-logo" src="logo.png" alt="Fischob logo" width="72" height="72">
+          <p class="download-meta mono">first release: TBD &middot; planned: windows &middot; linux &middot; macos</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="https://github.com/ishowdih/fischob" target="_blank" rel="noopener">Watch on GitHub</a>
+            <a class="btn btn-secondary btn-lg" href="https://github.com/ishowdih/fischob" target="_blank" rel="noopener">View repository</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gameplay">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// gameplay</p>
+          <h2>Swim. Eat. Grow. Survive.</h2>
+          <p class="section-sub">Fischob flips the usual fishing game: there is no fisher. You play the fish, in a 2D side-scrolling ocean that looks like it lives inside a terminal.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card">
+            <span class="chip mono">survival</span>
+            <h3>You are the fish</h3>
+            <p>Start as a juvenile minnow at the bottom of the food chain. Every meal makes you bigger, faster, and harder to swallow.</p>
+          </article>
+          <article class="card">
+            <span class="chip mono">exploration</span>
+            <h3>Explore the ocean</h3>
+            <p>Drift through kelp forests, coral reefs, open water, and dark trenches. Each zone hides new food, secrets, and dangers.</p>
+          </article>
+          <article class="card">
+            <span class="chip mono">danger</span>
+            <h3>Escape the big ones</h3>
+            <p>Sharks and other large predators patrol the water with real hunting behavior. Outswim them, outsmart them, or hide.</p>
+          </article>
+          <article class="card">
+            <span class="chip mono">presentation</span>
+            <h3>Terminal look, real 2D</h3>
+            <p>A full side-scrolling pixel world — like Terraria — styled to feel like it's running in a terminal. Not text art, but a real game world.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// features</p>
+          <h2>Built for the bottom of the food chain</h2>
+        </div>
+        <div class="grid grid-2">
+          <article class="card cat-card">
+            <h3>World &amp; Atmosphere</h3>
+            <ul>
+              <li>Dynamic day/night cycle that changes who's hunting.</li>
+              <li>Weather and currents that push you around.</li>
+              <li>Distinct biomes from sunlit shallows to the midnight zone.</li>
+              <li>Lightweight pixel art that runs on modest hardware.</li>
+            </ul>
+          </article>
+          <article class="card cat-card">
+            <h3>Survival &amp; Growth</h3>
+            <ul>
+              <li>Eat smaller creatures to gain size and speed.</li>
+              <li>Growth progression that unlocks deeper, riskier waters.</li>
+              <li>Stamina-limited dash for bursts of speed.</li>
+              <li>Save system so your fish keeps growing between sessions.</li>
+            </ul>
+          </article>
+          <article class="card cat-card">
+            <h3>Predators &amp; Threats</h3>
+            <ul>
+              <li>Sharks with hunting AI that track and chase.</li>
+              <li>The deeper you go, the bigger the things that live there.</li>
+              <li>Hide in kelp, rocks, and crevices to break line of sight.</li>
+              <li>Clear visual and audio cues when a hunter picks up your trail.</li>
+            </ul>
+          </article>
+          <article class="card cat-card">
+            <h3>Terminal Interface</h3>
+            <ul>
+              <li>Minimal, terminal-inspired HUD in monospace type.</li>
+              <li>Fully rebindable keyboard controls.</li>
+              <li>Readable danger and depth readouts, arcade-style.</li>
+              <li>Zero launchers, zero accounts, zero telemetry.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="quick-start">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// quick start</p>
+          <h2>How to get started</h2>
+          <p class="section-sub">Three steps between you and your first swim.</p>
+        </div>
+        <div class="grid grid-3 steps">
+          <article class="card step">
+            <span class="step-num mono">1</span>
+            <h3>Watch the repo</h3>
+            <p>Star and watch the repository so GitHub pings you the day the first build drops.</p>
+            <p class="mono snippet">github.com/ishowdih/fischob</p>
+          </article>
+          <article class="card step">
+            <span class="step-num mono">2</span>
+            <h3>Build from source</h3>
+            <p>Once the first release is out, clone the repo and follow the README to run it yourself.</p>
+            <pre class="codeblock mono"><code>git clone https://github.com/ishowdih/fischob
+cd fischob</code></pre>
+          </article>
+          <article class="card step">
+            <span class="step-num mono">3</span>
+            <h3>Dive in</h3>
+            <p>Launch the game, spawn as a small fish, find food, grow — and keep an eye on the shadows.</p>
+            <pre class="codeblock mono"><code><span class="key-inline">[wasd]</span> swim  <span class="key-inline">[space]</span> dash</code></pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="controls">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// controls</p>
+          <h2>Built for keyboards</h2>
+          <p class="section-sub">Planned default bindings — everything will be rebindable at launch.</p>
+        </div>
+        <div class="grid grid-3 keys">
+          <article class="card key-card">
+            <p class="key mono">W A S D / &larr;&uarr;&darr;&rarr;</p>
+            <p class="key-desc">Swim in any direction.</p>
+          </article>
+          <article class="card key-card">
+            <p class="key mono">space</p>
+            <p class="key-desc">Dash — a burst of speed to escape or chase.</p>
+          </article>
+          <article class="card key-card">
+            <p class="key mono">e</p>
+            <p class="key-desc">Eat smaller fish and food particles.</p>
+          </article>
+          <article class="card key-card">
+            <p class="key mono">q</p>
+            <p class="key-desc">Toggle the ocean map and depth view.</p>
+          </article>
+          <article class="card key-card">
+            <p class="key mono">esc</p>
+            <p class="key-desc">Pause and open settings.</p>
+          </article>
+          <article class="card key-card">
+            <p class="key mono">?</p>
+            <p class="key-desc">Show the in-game help screen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="compare">
+      <div class="page">
+        <div class="section-head">
+          <p class="eyebrow mono">// comparison</p>
+          <h2>How Fischob compares</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th scope="col"> </th>
+                <th scope="col" class="col-accent">Fischob</th>
+                <th scope="col">AAA fishing sim</th>
+                <th scope="col">Mobile fishing game</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Who you play as</th>
+                <td class="mono col-accent">the fish</td>
+                <td class="mono">the fisher</td>
+                <td class="mono">the fisher</td>
+              </tr>
+              <tr>
+                <th scope="row">The goal</th>
+                <td class="mono col-accent">stay off the menu</td>
+                <td class="mono">fill the trophy shelf</td>
+                <td class="mono">coins &amp; skins</td>
+              </tr>
+              <tr>
+                <th scope="row">Price</th>
+                <td class="mono col-accent">free</td>
+                <td class="mono">$59.99</td>
+                <td class="mono">free + ads / IAP</td>
+              </tr>
+              <tr>
+                <th scope="row">License</th>
+                <td class="mono col-accent">MIT</td>
+                <td class="mono">proprietary</td>
+                <td class="mono">proprietary</td>
+              </tr>
+              <tr>
+                <th scope="row">Internet required</th>
+                <td class="mono col-accent">no</td>
+                <td class="mono">for multiplayer</td>
+                <td class="mono">yes</td>
+              </tr>
+              <tr>
+                <th scope="row">Status</th>
+                <td class="mono col-accent">in development</td>
+                <td class="mono">released</td>
+                <td class="mono">released</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="section-note mono">scroll horizontally if the table overflows &rarr;</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="page footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="" width="20" height="20">
+        <span class="mono">fischob</span>
+      </div>
+      <p class="footer-note mono">released under the MIT license &middot; © 2025 ishowdih &middot; <a href="https://github.com/ishowdih/fischob">github.com/ishowdih/fischob</a></p>
+      <p class="footer-links">
+        <a href="#gameplay">gameplay</a> · <a href="#features">features</a> · <a href="#controls">controls</a> · <a href="#download">download</a>
+      </p>
+      <p class="footer-fine mono">you are the fish &middot; the sharks don't negotiate &middot; best played in the dark</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
